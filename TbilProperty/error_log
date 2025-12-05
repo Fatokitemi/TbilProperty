@@ -1,0 +1,30 @@
+[29-Nov-2025 17:17:58 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/lolizxkz/honeywey.org/TbilProperty/login.php:11
+Stack trace:
+#0 /home/lolizxkz/honeywey.org/TbilProperty/login.php(11): mysqli->__construct()
+#1 {main}
+  thrown in /home/lolizxkz/honeywey.org/TbilProperty/login.php on line 11
+[29-Nov-2025 17:31:56 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/lolizxkz/honeywey.org/TbilProperty/admin_sidebar.php on line 2
+[29-Nov-2025 17:32:16 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/lolizxkz/honeywey.org/TbilProperty/admin_sidebar.php on line 2
+[29-Nov-2025 17:32:39 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/lolizxkz/honeywey.org/TbilProperty/admin_view_property.php on line 4
+[29-Nov-2025 17:32:50 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/lolizxkz/honeywey.org/TbilProperty/admin_sidebar.php on line 2
+[29-Nov-2025 17:32:53 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/lolizxkz/honeywey.org/TbilProperty/admin_view_property.php on line 4
+[29-Nov-2025 17:43:10 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/lolizxkz/honeywey.org/TbilProperty/registration.php:9
+Stack trace:
+#0 /home/lolizxkz/honeywey.org/TbilProperty/registration.php(9): mysqli->__construct()
+#1 {main}
+  thrown in /home/lolizxkz/honeywey.org/TbilProperty/registration.php on line 9
+[29-Nov-2025 17:44:07 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/lolizxkz/honeywey.org/TbilProperty/admin_sidebar.php on line 2
+[29-Nov-2025 17:44:34 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/lolizxkz/honeywey.org/TbilProperty/admin_sidebar.php on line 2
+[29-Nov-2025 17:44:41 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/lolizxkz/honeywey.org/TbilProperty/admin_sidebar.php on line 2
+[29-Nov-2025 17:44:58 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/lolizxkz/honeywey.org/TbilProperty/admin_sidebar.php on line 2
+[29-Nov-2025 18:54:38 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/lolizxkz/honeywey.org/TbilProperty/registration.php:9
+Stack trace:
+#0 /home/lolizxkz/honeywey.org/TbilProperty/registration.php(9): mysqli->__construct()
+#1 {main}
+  thrown in /home/lolizxkz/honeywey.org/TbilProperty/registration.php on line 9
+[29-Nov-2025 20:20:24 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/lolizxkz/honeywey.org/TbilProperty/admin_sidebar.php on line 2
+[03-Dec-2025 18:33:47 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/lolizxkz/honeywey.org/TbilProperty/registration.php:9
+Stack trace:
+#0 /home/lolizxkz/honeywey.org/TbilProperty/registration.php(9): mysqli->__construct()
+#1 {main}
+  thrown in /home/lolizxkz/honeywey.org/TbilProperty/registration.php on line 9
